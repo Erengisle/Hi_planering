@@ -37,14 +37,15 @@ läser planeringen från arket **Planeringsbas 2026/27**
 (`1odzBFIpAbshowXc31JCKIm2bXHKjJnii41WLDiBeSm8`, delat "Alla med länken kan
 visa"). Där finns en flik per klass som ett Apps Script genererar ur
 kursföljd, kalender och undantag: Utdata NAA24 (gid 5), Utdata NAB24 (gid 6),
-Utdata EK26 (gid 7). Flikarna har samma 6 kolumner och radkonventioner som
+Utdata EK26 (gid 7). Även SVA1 NAB26 (Utdata NAB26, gid 10) och SVA2
+EKNA25:1 (Utdata EKNA25-1, gid 12) läser Planeringsbas. Flikarna har samma 6 kolumner och radkonventioner som
 klassarken. Byt inte namn på flikarna och ta inte bort dem – sidorna hittar
 dem via gid.
 
 Reserv: med `?gammal=1` i adressen läser sidan (och nedräknaren) klassens
 gamla planeringsark i stället, t.ex.
 `https://erengisle.github.io/Hi_planering/hi1b/naa24/?gammal=1`. Sidan visar
-då en gul rad överst. Svenskkurserna läser fortfarande sina egna ark.
+då en gul rad överst. Svenska 3 (EKA24) läser fortfarande sitt eget ark.
 
 ## Utskrift per moment (för läraren)
 
