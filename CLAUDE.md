@@ -84,7 +84,7 @@ Special row conventions, all implemented in the parsing loop inside
   serialization) used to render a "N dagar till provet" chip
   (`momentExamDates[moment]`, parsed by `parseSheetDate`/`countdownText`).
 - **Exams**: `collectExams(moment)` finds exams from day cells matching
-  `isProv()` (regex `EXAM_WORDS`: "prov", "litteratursamtal", minus
+  `isProv()` (regex `EXAM_WORDS`: "prov" — "litteratursamtal" removed 2026-12-04 since lessons mention it without being the exam — minus
   `NOT_EXAM` "inför …prov"; date derived from `Vecka` + weekday in
   `DAY1_LABEL`/`DAY2_LABEL` via `dateFromWeek`, year from the school year:
   weeks 27–53 = autumn, 1–26 = the following spring; the sheets span a whole
