@@ -202,8 +202,10 @@ ovanför veckokorten, istället för att bli en egen (tom) vecka.
 ## Prov och nedräkning
 
 Ett prov hittas automatiskt när en cell innehåller något av orden
-**prov** eller **litteratursamtal** (stora/små bokstäver spelar ingen
-roll). Du behöver inte skriva något datum – det räknas ut från
+ordet **prov** (stora/små bokstäver spelar ingen roll). Ordet
+"litteratursamtal" räknas inte längre som prov, eftersom lektioner som
+förbereder samtalet också nämner det. Är ett litteratursamtal provet, skriv
+"prov" i texten (t.ex. "Litteratursamtal (prov)"). Du behöver inte skriva något datum – det räknas ut från
 veckonumret och veckodagen:
 
 - **I en dagkolumn** (t.ex. "Prov på kap 5–6"): provet ligger den dagen,
@@ -218,7 +220,7 @@ till våren därpå.
 
 Obs: nästan allt som innehåller orden räknas, t.ex. "Vi avslutade provet
 idag". Undantaget är "inför …prov" ("Inför kursprov", "Plugga inför
-provet"), som inte räknas. Använd därför "prov"/"litteratursamtal" bara
+provet"), som inte räknas. Använd därför "prov" bara
 när det faktiskt är ett prov. Fler ord kan läggas till i `EXAM_WORDS` i
 koden.
 
